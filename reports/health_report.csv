@@ -1,0 +1,4 @@
+Server,CPU %,CPU Status,Memory %,Memory Status,Disk %,Disk Status,Docker,Nginx,Uptime,Last Scan,Overall Status,Error
+15.134.145.64,0,HEALTHY,50,HEALTHY,98,CRITICAL,active,active,"up 1 day, 5 hours, 41 minutes",2026-12-11T11:15:13+00:00,CRITICAL,None
+52.62.24.223,41,HEALTHY,39,HEALTHY,47,HEALTHY,inactive,inactive,"up 1 day, 5 hours, 41 minutes",2026-12-11T11:15:20+00:00,HEALTHY,None
+3.24.82.255,3,HEALTHY,53,HEALTHY,40,HEALTHY,active,active,"up 1 day, 5 hours, 41 minutes",2026-12-11T11:15:26+00:00,HEALTHY,None

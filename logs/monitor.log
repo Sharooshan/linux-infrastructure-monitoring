@@ -1,0 +1,312 @@
+import logging
+
+logging.basicConfig(
+    filename="logs/monitor.log",
+    level=logging.INFO
+)
+
+logging.info("Connected to server")2026-12-09 09:02:44,782 - INFO - Connected (version 2.0, client OpenSSH_10.2p1)
+2026-12-09 09:02:46,145 - INFO - Authentication (publickey) successful!
+2026-12-09 09:02:48,782 - INFO - Connected (version 2.0, client OpenSSH_10.2p1)
+2026-12-09 09:02:49,915 - INFO - Authentication (publickey) successful!
+2026-12-09 09:02:52,571 - INFO - Connected (version 2.0, client OpenSSH_8.9p1)
+2026-12-09 09:02:53,673 - INFO - Authentication (publickey) successful!
+2026-12-09 09:55:43,878 - INFO - Connecting to 54.153.149.61
+2026-12-09 09:55:44,541 - INFO - Connected (version 2.0, client OpenSSH_10.2p1)
+2026-12-09 09:55:45,898 - INFO - Authentication (publickey) successful!
+2026-12-09 09:55:48,158 - INFO - 54.153.149.61 Disk:98% Status:CRITICAL
+2026-12-09 09:55:48,158 - INFO - Connecting to 13.210.233.102
+2026-12-09 09:55:48,596 - INFO - Connected (version 2.0, client OpenSSH_10.2p1)
+2026-12-09 09:55:49,726 - INFO - Authentication (publickey) successful!
+2026-12-09 09:55:52,014 - INFO - 13.210.233.102 Disk:42% Status:HEALTHY
+2026-12-09 09:55:52,014 - INFO - Connecting to 3.24.82.255
+2026-12-09 09:55:52,450 - INFO - Connected (version 2.0, client OpenSSH_8.9p1)
+2026-12-09 09:55:53,554 - INFO - Authentication (publickey) successful!
+2026-12-09 09:55:55,859 - INFO - 3.24.82.255 Disk:40% Status:HEALTHY
+2026-12-09 10:00:37,956 - INFO - Connecting to 54.153.149.61
+2026-12-09 10:00:38,600 - INFO - Connected (version 2.0, client OpenSSH_10.2p1)
+2026-12-09 10:00:39,965 - INFO - Authentication (publickey) successful!
+2026-12-09 10:00:42,154 - INFO - 54.153.149.61 Disk:98% Memory:45% Disk Status:CRITICAL Memory Status:HEALTHY
+2026-12-09 10:00:42,155 - INFO - Connecting to 13.210.233.102
+2026-12-09 10:00:42,579 - INFO - Connected (version 2.0, client OpenSSH_10.2p1)
+2026-12-09 10:00:43,731 - INFO - Authentication (publickey) successful!
+2026-12-09 10:00:46,161 - INFO - 13.210.233.102 Disk:42% Memory:34% Disk Status:HEALTHY Memory Status:HEALTHY
+2026-12-09 10:00:46,161 - INFO - Connecting to 3.24.82.255
+2026-12-09 10:00:46,595 - INFO - Connected (version 2.0, client OpenSSH_8.9p1)
+2026-12-09 10:00:47,904 - INFO - Authentication (publickey) successful!
+2026-12-09 10:00:50,190 - INFO - 3.24.82.255 Disk:40% Memory:30% Disk Status:HEALTHY Memory Status:HEALTHY
+2026-12-09 10:03:45,988 - INFO - Connecting to 54.153.149.61
+2026-12-09 10:03:46,612 - INFO - Connected (version 2.0, client OpenSSH_10.2p1)
+2026-12-09 10:03:47,970 - INFO - Authentication (publickey) successful!
+2026-12-09 10:03:50,174 - INFO - 54.153.149.61 Disk:98% Memory:45% Disk Status:CRITICAL Memory Status:HEALTHY
+2026-12-09 10:03:50,174 - INFO - Connecting to 13.210.233.102
+2026-12-09 10:03:50,596 - INFO - Connected (version 2.0, client OpenSSH_10.2p1)
+2026-12-09 10:03:51,751 - INFO - Authentication (publickey) successful!
+2026-12-09 10:03:53,973 - INFO - 13.210.233.102 Disk:42% Memory:34% Disk Status:HEALTHY Memory Status:HEALTHY
+2026-12-09 10:03:53,973 - INFO - Connecting to 3.24.82.255
+2026-12-09 10:03:54,405 - INFO - Connected (version 2.0, client OpenSSH_8.9p1)
+2026-12-09 10:03:55,520 - INFO - Authentication (publickey) successful!
+2026-12-09 10:03:57,828 - INFO - 3.24.82.255 Disk:40% Memory:29% Disk Status:HEALTHY Memory Status:HEALTHY
+2026-12-09 11:08:05,920 - INFO - Connecting to 54.153.149.61
+2026-12-09 11:08:06,355 - INFO - Connected (version 2.0, client OpenSSH_10.2p1)
+2026-12-09 11:08:07,519 - INFO - Authentication (publickey) successful!
+2026-12-09 11:08:09,765 - INFO - 54.153.149.61 Disk:98% Memory:45% Disk Status:CRITICAL Memory Status:HEALTHY
+2026-12-09 11:08:09,765 - INFO - Connecting to 13.210.233.102
+2026-12-09 11:08:10,193 - INFO - Connected (version 2.0, client OpenSSH_10.2p1)
+2026-12-09 11:08:11,338 - INFO - Authentication (publickey) successful!
+2026-12-09 11:08:13,620 - INFO - 13.210.233.102 Disk:42% Memory:33% Disk Status:HEALTHY Memory Status:HEALTHY
+2026-12-09 11:08:13,621 - INFO - Connecting to 3.24.82.255
+2026-12-09 11:08:14,036 - INFO - Connected (version 2.0, client OpenSSH_8.9p1)
+2026-12-09 11:08:15,147 - INFO - Authentication (publickey) successful!
+2026-12-09 11:08:17,459 - INFO - 3.24.82.255 Disk:40% Memory:30% Disk Status:HEALTHY Memory Status:HEALTHY
+2026-12-09 11:08:30,585 - INFO - Connecting to 54.153.149.61
+2026-12-09 11:08:31,009 - INFO - Connected (version 2.0, client OpenSSH_10.2p1)
+2026-12-09 11:08:32,168 - INFO - Authentication (publickey) successful!
+2026-12-09 11:08:34,026 - INFO - 54.153.149.61 Disk:98% Memory:45% Disk Status:CRITICAL Memory Status:HEALTHY
+2026-12-09 11:08:34,026 - INFO - Connecting to 13.210.233.102
+2026-12-09 11:08:34,448 - INFO - Connected (version 2.0, client OpenSSH_10.2p1)
+2026-12-09 11:08:35,594 - INFO - Authentication (publickey) successful!
+2026-12-09 11:08:37,518 - INFO - 13.210.233.102 Disk:42% Memory:33% Disk Status:HEALTHY Memory Status:HEALTHY
+2026-12-09 11:08:37,518 - INFO - Connecting to 3.24.82.255
+2026-12-09 11:08:37,942 - INFO - Connected (version 2.0, client OpenSSH_8.9p1)
+2026-12-09 11:08:39,059 - INFO - Authentication (publickey) successful!
+2026-12-09 11:08:41,060 - INFO - 3.24.82.255 Disk:40% Memory:28% Disk Status:HEALTHY Memory Status:HEALTHY
+2026-12-10 05:34:03,566 - INFO - Connecting to 54.153.149.61
+2026-12-10 05:34:24,611 - ERROR - 54.153.149.61 Failed : [WinError 10060] A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond
+2026-12-10 05:34:24,611 - INFO - Connecting to 13.210.233.102
+2026-12-10 05:34:25,049 - INFO - Connected (version 2.0, client OpenSSH_8.9p1)
+2026-12-10 05:34:26,338 - INFO - Authentication (publickey) failed.
+2026-12-10 05:34:26,385 - ERROR - 13.210.233.102 Failed : encountered RSA key, expected OPENSSH key
+2026-12-10 05:34:26,385 - INFO - Connecting to 3.24.82.255
+2026-12-10 05:34:26,822 - INFO - Connected (version 2.0, client OpenSSH_8.9p1)
+2026-12-10 05:34:27,963 - INFO - Authentication (publickey) successful!
+2026-12-10 05:34:30,625 - INFO - 3.24.82.255 Disk:40% Memory:31% Disk Status:HEALTHY Memory Status:HEALTHY
+2026-12-10 05:37:48,869 - INFO - Connecting to 54.153.149.61
+2026-12-10 05:38:09,883 - ERROR - 54.153.149.61 failed : [WinError 10060] A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond
+2026-12-10 05:38:09,883 - INFO - Connecting to 13.210.233.102
+2026-12-10 05:38:10,313 - INFO - Connected (version 2.0, client OpenSSH_8.9p1)
+2026-12-10 05:38:11,605 - INFO - Authentication (publickey) failed.
+2026-12-10 05:38:11,639 - ERROR - 13.210.233.102 failed : encountered RSA key, expected OPENSSH key
+2026-12-10 05:38:11,640 - INFO - Connecting to 3.24.82.255
+2026-12-10 05:38:12,053 - INFO - Connected (version 2.0, client OpenSSH_8.9p1)
+2026-12-10 05:38:13,161 - INFO - Authentication (publickey) successful!
+2026-12-10 05:38:16,250 - INFO - 3.24.82.255 Disk:40% Memory:30% Overall:HEALTHY
+2026-12-10 05:49:52,826 - INFO - Connecting to 15.134.145.64
+2026-12-10 05:49:53,502 - INFO - Connected (version 2.0, client OpenSSH_10.2p1)
+2026-12-10 05:49:54,902 - INFO - Authentication (publickey) successful!
+2026-12-10 05:49:58,149 - INFO - 15.134.145.64 Disk:98% Memory:45% Overall:CRITICAL
+2026-12-10 05:49:58,149 - INFO - Connecting to 52.62.24.223
+2026-12-10 05:49:58,580 - INFO - Connected (version 2.0, client OpenSSH_10.2p1)
+2026-12-10 05:49:59,758 - INFO - Authentication (publickey) successful!
+2026-12-10 05:50:03,070 - INFO - 52.62.24.223 Disk:42% Memory:33% Overall:HEALTHY
+2026-12-10 05:50:03,070 - INFO - Connecting to 3.24.82.255
+2026-12-10 05:50:03,507 - INFO - Connected (version 2.0, client OpenSSH_8.9p1)
+2026-12-10 05:50:04,615 - INFO - Authentication (publickey) successful!
+2026-12-10 05:50:07,647 - INFO - 3.24.82.255 Disk:40% Memory:30% Overall:HEALTHY
+2026-12-10 05:55:03,119 - INFO - Connected (version 2.0, client OpenSSH_10.2p1)
+2026-12-10 05:55:04,288 - INFO - Authentication (publickey) successful!
+2026-12-10 05:55:07,810 - INFO - 15.134.145.64 Disk:98% Memory:46%
+2026-12-10 05:55:08,235 - INFO - Connected (version 2.0, client OpenSSH_10.2p1)
+2026-12-10 05:55:09,386 - INFO - Authentication (publickey) successful!
+2026-12-10 05:55:13,435 - INFO - 52.62.24.223 Disk:42% Memory:36%
+2026-12-10 05:55:13,855 - INFO - Connected (version 2.0, client OpenSSH_8.9p1)
+2026-12-10 05:55:14,963 - INFO - Authentication (publickey) successful!
+2026-12-10 05:55:18,594 - INFO - 3.24.82.255 Disk:40% Memory:29%
+2026-12-10 05:56:45,355 - INFO - Connected (version 2.0, client OpenSSH_10.2p1)
+2026-12-10 05:56:46,637 - INFO - Authentication (publickey) successful!
+2026-12-10 05:56:50,151 - INFO - 15.134.145.64 Disk:98% Memory:46%
+2026-12-10 05:56:50,580 - INFO - Connected (version 2.0, client OpenSSH_10.2p1)
+2026-12-10 05:56:51,718 - INFO - Authentication (publickey) successful!
+2026-12-10 05:56:55,233 - INFO - 52.62.24.223 Disk:42% Memory:34%
+2026-12-10 05:56:55,658 - INFO - Connected (version 2.0, client OpenSSH_8.9p1)
+2026-12-10 05:56:56,763 - INFO - Authentication (publickey) successful!
+2026-12-10 05:57:00,401 - INFO - 3.24.82.255 Disk:40% Memory:30%
+2026-12-10 06:10:00,764 - INFO - Connected (version 2.0, client OpenSSH_10.2p1)
+2026-12-10 06:10:02,171 - INFO - Authentication (publickey) successful!
+2026-12-10 06:10:05,967 - INFO - 15.134.145.64 Disk:98% Memory:46%
+2026-12-10 06:10:06,393 - INFO - Connected (version 2.0, client OpenSSH_10.2p1)
+2026-12-10 06:10:07,531 - INFO - Authentication (publickey) successful!
+2026-12-10 06:10:11,061 - INFO - 52.62.24.223 Disk:42% Memory:35%
+2026-12-10 06:10:11,489 - INFO - Connected (version 2.0, client OpenSSH_8.9p1)
+2026-12-10 06:10:12,593 - INFO - Authentication (publickey) successful!
+2026-12-10 06:10:16,223 - INFO - 3.24.82.255 Disk:40% Memory:31%
+2026-12-10 07:38:45,649 - INFO - Connected (version 2.0, client OpenSSH_10.2p1)
+2026-12-10 07:38:46,806 - INFO - Authentication (publickey) successful!
+2026-12-10 07:38:50,784 - INFO - 15.134.145.64 Disk:98% Memory:51%
+2026-12-10 07:38:51,209 - INFO - Connected (version 2.0, client OpenSSH_10.2p1)
+2026-12-10 07:38:52,373 - INFO - Authentication (publickey) successful!
+2026-12-10 07:38:56,193 - INFO - 52.62.24.223 Disk:42% Memory:38%
+2026-12-10 07:38:56,619 - INFO - Connected (version 2.0, client OpenSSH_8.9p1)
+2026-12-10 07:38:57,736 - INFO - Authentication (publickey) successful!
+2026-12-10 07:39:01,751 - INFO - 3.24.82.255 Disk:40% Memory:29%
+2026-12-10 08:06:53,354 - INFO - Connected (version 2.0, client OpenSSH_10.2p1)
+2026-12-10 08:06:54,513 - INFO - Authentication (publickey) successful!
+2026-12-10 08:06:59,372 - INFO - 15.134.145.64 CPU:0% Memory:49% Disk:98% Status:CRITICAL
+2026-12-10 08:06:59,801 - INFO - Connected (version 2.0, client OpenSSH_10.2p1)
+2026-12-10 08:07:00,932 - INFO - Authentication (publickey) successful!
+2026-12-10 08:07:05,355 - INFO - 52.62.24.223 CPU:0% Memory:37% Disk:42% Status:HEALTHY
+2026-12-10 08:07:05,786 - INFO - Connected (version 2.0, client OpenSSH_8.9p1)
+2026-12-10 08:07:06,875 - INFO - Authentication (publickey) successful!
+2026-12-10 08:07:11,357 - INFO - 3.24.82.255 CPU:0% Memory:32% Disk:40% Status:HEALTHY
+2026-12-10 10:55:52,446 - INFO - Connected (version 2.0, client OpenSSH_10.2p1)
+2026-12-10 10:55:53,599 - INFO - Authentication (publickey) successful!
+2026-12-10 10:55:58,403 - ERROR - 15.134.145.64 failed: Unable to parse CPU output: %Cpu(s):  0.0 us,  0.0 sy,  0.0 ni,100.0 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st
+2026-12-10 10:55:58,823 - INFO - Connected (version 2.0, client OpenSSH_10.2p1)
+2026-12-10 10:55:59,974 - INFO - Authentication (publickey) successful!
+2026-12-10 10:56:05,023 - ERROR - 52.62.24.223 failed: Unable to parse CPU output: %Cpu(s): 52.4 us,  0.0 sy,  0.0 ni, 47.6 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st
+2026-12-10 10:56:05,457 - INFO - Connected (version 2.0, client OpenSSH_8.9p1)
+2026-12-10 10:56:06,994 - INFO - Authentication (publickey) successful!
+2026-12-10 10:56:11,531 - ERROR - 3.24.82.255 failed: Unable to parse CPU output: %Cpu(s):  3.1 us,  3.1 sy,  0.0 ni, 93.8 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st
+2026-12-10 10:59:20,811 - INFO - Starting infrastructure health monitoring
+2026-12-10 10:59:20,811 - INFO - Starting health check: 15.134.145.64
+2026-12-10 10:59:20,811 - INFO - Connecting to server: 15.134.145.64
+2026-12-10 10:59:21,241 - INFO - Connected (version 2.0, client OpenSSH_10.2p1)
+2026-12-10 10:59:22,399 - INFO - Authentication (publickey) successful!
+2026-12-10 10:59:26,776 - INFO - 15.134.145.64 | CPU: 4% | Memory: 51% | Disk: 98% | Status: CRITICAL
+2026-12-10 10:59:26,776 - INFO - Starting health check: 52.62.24.223
+2026-12-10 10:59:26,776 - INFO - Connecting to server: 52.62.24.223
+2026-12-10 10:59:27,208 - INFO - Connected (version 2.0, client OpenSSH_10.2p1)
+2026-12-10 10:59:28,338 - INFO - Authentication (publickey) successful!
+2026-12-10 10:59:32,725 - INFO - 52.62.24.223 | CPU: 4% | Memory: 39% | Disk: 45% | Status: HEALTHY
+2026-12-10 10:59:32,725 - INFO - Starting health check: 3.24.82.255
+2026-12-10 10:59:32,740 - INFO - Connecting to server: 3.24.82.255
+2026-12-10 10:59:33,166 - INFO - Connected (version 2.0, client OpenSSH_8.9p1)
+2026-12-10 10:59:34,276 - INFO - Authentication (publickey) successful!
+2026-12-10 10:59:39,074 - INFO - 3.24.82.255 | CPU: 0% | Memory: 53% | Disk: 40% | Status: HEALTHY
+2026-12-10 10:59:39,111 - INFO - Infrastructure health monitoring completed
+2026-12-10 11:06:23,814 - INFO - Starting infrastructure health monitoring
+2026-12-10 11:06:23,816 - INFO - Starting health check: 15.134.145.64
+2026-12-10 11:06:23,816 - INFO - Connecting to server: 15.134.145.64
+2026-12-10 11:06:24,242 - INFO - Connected (version 2.0, client OpenSSH_10.2p1)
+2026-12-10 11:06:25,409 - INFO - Authentication (publickey) successful!
+2026-12-10 11:06:30,163 - INFO - 15.134.145.64 | CPU: 9% | Memory: 49% | Disk: 98% | Status: CRITICAL
+2026-12-10 11:06:30,163 - INFO - Starting health check: 52.62.24.223
+2026-12-10 11:06:30,163 - INFO - Connecting to server: 52.62.24.223
+2026-12-10 11:06:30,589 - INFO - Connected (version 2.0, client OpenSSH_10.2p1)
+2026-12-10 11:06:31,736 - INFO - Authentication (publickey) successful!
+2026-12-10 11:06:36,119 - INFO - 52.62.24.223 | CPU: 5% | Memory: 39% | Disk: 45% | Status: HEALTHY
+2026-12-10 11:06:36,119 - INFO - Starting health check: 3.24.82.255
+2026-12-10 11:06:36,119 - INFO - Connecting to server: 3.24.82.255
+2026-12-10 11:06:36,538 - INFO - Connected (version 2.0, client OpenSSH_8.9p1)
+2026-12-10 11:06:37,651 - INFO - Authentication (publickey) successful!
+2026-12-10 11:06:42,119 - INFO - 3.24.82.255 | CPU: 0% | Memory: 54% | Disk: 40% | Status: HEALTHY
+2026-12-10 11:06:42,170 - INFO - Infrastructure health monitoring completed
+2026-12-10 11:21:13,115 - INFO - Starting infrastructure health monitoring
+2026-12-10 11:21:13,116 - INFO - Starting health check: 15.134.145.64
+2026-12-10 11:21:13,116 - INFO - Connecting to server: 15.134.145.64
+2026-12-10 11:21:13,603 - INFO - Connected (version 2.0, client OpenSSH_10.2p1)
+2026-12-10 11:21:14,804 - INFO - Authentication (publickey) successful!
+2026-12-10 11:21:19,556 - INFO - 15.134.145.64 | CPU: 0% | Memory: 49% | Disk: 98% | Status: CRITICAL
+2026-12-10 11:21:19,557 - INFO - Starting health check: 52.62.24.223
+2026-12-10 11:21:19,557 - INFO - Connecting to server: 52.62.24.223
+2026-12-10 11:21:19,984 - INFO - Connected (version 2.0, client OpenSSH_10.2p1)
+2026-12-10 11:21:21,120 - INFO - Authentication (publickey) successful!
+2026-12-10 11:21:25,854 - INFO - 52.62.24.223 | CPU: 4% | Memory: 39% | Disk: 45% | Status: HEALTHY
+2026-12-10 11:21:25,854 - INFO - Starting health check: 3.24.82.255
+2026-12-10 11:21:25,854 - INFO - Connecting to server: 3.24.82.255
+2026-12-10 11:21:26,286 - INFO - Connected (version 2.0, client OpenSSH_8.9p1)
+2026-12-10 11:21:27,387 - INFO - Authentication (publickey) successful!
+2026-12-10 11:21:31,918 - INFO - 3.24.82.255 | CPU: 52% | Memory: 54% | Disk: 40% | Status: HEALTHY
+2026-12-10 11:21:31,961 - INFO - Infrastructure health monitoring completed
+2026-12-10 11:21:43,463 - INFO - Starting infrastructure health monitoring
+2026-12-10 11:21:43,464 - INFO - Starting health check: 15.134.145.64
+2026-12-10 11:21:43,464 - INFO - Connecting to server: 15.134.145.64
+2026-12-10 11:21:43,883 - INFO - Connected (version 2.0, client OpenSSH_10.2p1)
+2026-12-10 11:21:45,043 - INFO - Authentication (publickey) successful!
+2026-12-10 11:21:49,199 - INFO - 15.134.145.64 | CPU: 4% | Memory: 49% | Disk: 98% | Status: CRITICAL
+2026-12-10 11:21:49,200 - INFO - Starting health check: 52.62.24.223
+2026-12-10 11:21:49,200 - INFO - Connecting to server: 52.62.24.223
+2026-12-10 11:21:49,626 - INFO - Connected (version 2.0, client OpenSSH_10.2p1)
+2026-12-10 11:21:50,768 - INFO - Authentication (publickey) successful!
+2026-12-10 11:21:55,049 - INFO - 52.62.24.223 | CPU: 5% | Memory: 37% | Disk: 45% | Status: HEALTHY
+2026-12-10 11:21:55,049 - INFO - Starting health check: 3.24.82.255
+2026-12-10 11:21:55,049 - INFO - Connecting to server: 3.24.82.255
+2026-12-10 11:21:55,479 - INFO - Connected (version 2.0, client OpenSSH_8.9p1)
+2026-12-10 11:21:56,593 - INFO - Authentication (publickey) successful!
+2026-12-10 11:22:00,798 - INFO - 3.24.82.255 | CPU: 3% | Memory: 52% | Disk: 40% | Status: HEALTHY
+2026-12-10 11:22:00,823 - INFO - Infrastructure health monitoring completed
+2026-12-10 11:48:18,423 - INFO - Starting infrastructure health monitoring
+2026-12-10 11:48:18,424 - INFO - Starting health check: 15.134.145.64
+2026-12-10 11:48:18,424 - INFO - Connecting to server: 15.134.145.64
+2026-12-10 11:48:18,853 - INFO - Connected (version 2.0, client OpenSSH_10.2p1)
+2026-12-10 11:48:19,994 - INFO - Authentication (publickey) successful!
+2026-12-10 11:48:24,727 - INFO - 15.134.145.64 | CPU: 0% | Memory: 50% | Disk: 98% | Status: CRITICAL
+2026-12-10 11:48:24,727 - INFO - Starting health check: 52.62.24.223
+2026-12-10 11:48:24,727 - INFO - Connecting to server: 52.62.24.223
+2026-12-10 11:48:25,151 - INFO - Connected (version 2.0, client OpenSSH_10.2p1)
+2026-12-10 11:48:26,291 - INFO - Authentication (publickey) successful!
+2026-12-10 11:48:30,676 - INFO - 52.62.24.223 | CPU: 0% | Memory: 39% | Disk: 45% | Status: HEALTHY
+2026-12-10 11:48:30,676 - INFO - Starting health check: 3.24.82.255
+2026-12-10 11:48:30,676 - INFO - Connecting to server: 3.24.82.255
+2026-12-10 11:48:31,110 - INFO - Connected (version 2.0, client OpenSSH_8.9p1)
+2026-12-10 11:48:32,224 - INFO - Authentication (publickey) successful!
+2026-12-10 11:48:36,695 - INFO - 3.24.82.255 | CPU: 3% | Memory: 55% | Disk: 40% | Status: HEALTHY
+2026-12-10 11:48:36,743 - INFO - Infrastructure health monitoring completed
+2026-12-10 11:50:36,713 - INFO - Starting infrastructure health monitoring
+2026-12-10 11:50:36,715 - INFO - Starting health check: 15.134.145.64
+2026-12-10 11:50:36,715 - INFO - Connecting to server: 15.134.145.64
+2026-12-10 11:50:37,584 - INFO - Connected (version 2.0, client OpenSSH_10.2p1)
+2026-12-10 11:50:38,749 - INFO - Authentication (publickey) successful!
+2026-12-10 11:50:43,119 - INFO - 15.134.145.64 | CPU: 5% | Memory: 49% | Disk: 98% | Status: CRITICAL
+2026-12-10 11:50:43,119 - INFO - Starting health check: 52.62.24.223
+2026-12-10 11:50:43,119 - INFO - Connecting to server: 52.62.24.223
+2026-12-10 11:50:43,547 - INFO - Connected (version 2.0, client OpenSSH_10.2p1)
+2026-12-10 11:50:44,698 - INFO - Authentication (publickey) successful!
+2026-12-10 11:50:49,360 - INFO - 52.62.24.223 | CPU: 5% | Memory: 39% | Disk: 45% | Status: HEALTHY
+2026-12-10 11:50:49,362 - INFO - Starting health check: 3.24.82.255
+2026-12-10 11:50:49,362 - INFO - Connecting to server: 3.24.82.255
+2026-12-10 11:50:49,792 - INFO - Connected (version 2.0, client OpenSSH_8.9p1)
+2026-12-10 11:50:50,885 - INFO - Authentication (publickey) successful!
+2026-12-10 11:50:55,387 - INFO - 3.24.82.255 | CPU: 3% | Memory: 55% | Disk: 40% | Status: HEALTHY
+2026-12-10 11:50:55,423 - INFO - Infrastructure health monitoring completed
+2026-12-11 06:31:40,464 - INFO - Starting infrastructure health monitoring
+2026-12-11 06:31:40,464 - INFO - Starting health check: 15.134.145.64
+2026-12-11 06:31:40,464 - INFO - Connecting to server: 15.134.145.64
+2026-12-11 06:31:40,880 - INFO - Connected (version 2.0, client OpenSSH_10.2p1)
+2026-12-11 06:31:42,045 - INFO - Authentication (publickey) successful!
+2026-12-11 06:31:46,973 - INFO - 15.134.145.64 | CPU: 5% | Memory: 51% | Disk: 98% | Status: CRITICAL
+2026-12-11 06:31:46,975 - INFO - Starting health check: 52.62.24.223
+2026-12-11 06:31:46,975 - INFO - Connecting to server: 52.62.24.223
+2026-12-11 06:31:47,427 - INFO - Connected (version 2.0, client OpenSSH_10.2p1)
+2026-12-11 06:31:48,588 - INFO - Authentication (publickey) successful!
+2026-12-11 06:31:53,425 - INFO - 52.62.24.223 | CPU: 4% | Memory: 39% | Disk: 47% | Status: HEALTHY
+2026-12-11 06:31:53,426 - INFO - Starting health check: 3.24.82.255
+2026-12-11 06:31:53,426 - INFO - Connecting to server: 3.24.82.255
+2026-12-11 06:31:53,845 - INFO - Connected (version 2.0, client OpenSSH_8.9p1)
+2026-12-11 06:31:54,982 - INFO - Authentication (publickey) successful!
+2026-12-11 06:31:59,808 - INFO - 3.24.82.255 | CPU: 0% | Memory: 54% | Disk: 40% | Status: HEALTHY
+2026-12-11 06:31:59,859 - INFO - Infrastructure health monitoring completed
+2026-12-11 08:39:35,267 - INFO - Starting infrastructure health monitoring
+2026-12-11 08:39:35,268 - INFO - Starting health check: 15.134.145.64
+2026-12-11 08:39:35,268 - INFO - Connecting to server: 15.134.145.64
+2026-12-11 08:39:35,690 - INFO - Connected (version 2.0, client OpenSSH_10.2p1)
+2026-12-11 08:39:36,838 - INFO - Authentication (publickey) successful!
+2026-12-11 08:39:41,587 - INFO - 15.134.145.64 | CPU: 9% | Memory: 52% | Disk: 98% | Status: CRITICAL
+2026-12-11 08:39:41,590 - INFO - Starting health check: 52.62.24.223
+2026-12-11 08:39:41,590 - INFO - Connecting to server: 52.62.24.223
+2026-12-11 08:39:42,015 - INFO - Connected (version 2.0, client OpenSSH_10.2p1)
+2026-12-11 08:39:43,159 - INFO - Authentication (publickey) successful!
+2026-12-11 08:39:47,598 - INFO - 52.62.24.223 | CPU: 0% | Memory: 39% | Disk: 47% | Status: HEALTHY
+2026-12-11 08:39:47,599 - INFO - Starting health check: 3.24.82.255
+2026-12-11 08:39:47,599 - INFO - Connecting to server: 3.24.82.255
+2026-12-11 08:39:48,026 - INFO - Connected (version 2.0, client OpenSSH_8.9p1)
+2026-12-11 08:39:49,150 - INFO - Authentication (publickey) successful!
+2026-12-11 08:39:54,009 - INFO - 3.24.82.255 | CPU: 3% | Memory: 53% | Disk: 40% | Status: HEALTHY
+2026-12-11 08:39:54,076 - INFO - Infrastructure health monitoring completed
+2026-12-11 11:15:07,768 - INFO - Starting infrastructure health monitoring
+2026-12-11 11:15:07,770 - INFO - Starting health check: 15.134.145.64
+2026-12-11 11:15:07,771 - INFO - Connecting to server: 15.134.145.64
+2026-12-11 11:15:08,206 - INFO - Connected (version 2.0, client OpenSSH_10.2p1)
+2026-12-11 11:15:09,369 - INFO - Authentication (publickey) successful!
+2026-12-11 11:15:13,846 - INFO - 15.134.145.64 | CPU: 0% | Memory: 50% | Disk: 98% | Status: CRITICAL
+2026-12-11 11:15:13,848 - INFO - Starting health check: 52.62.24.223
+2026-12-11 11:15:13,848 - INFO - Connecting to server: 52.62.24.223
+2026-12-11 11:15:14,272 - INFO - Connected (version 2.0, client OpenSSH_10.2p1)
+2026-12-11 11:15:15,418 - INFO - Authentication (publickey) successful!
+2026-12-11 11:15:20,276 - INFO - 52.62.24.223 | CPU: 41% | Memory: 39% | Disk: 47% | Status: HEALTHY
+2026-12-11 11:15:20,276 - INFO - Starting health check: 3.24.82.255
+2026-12-11 11:15:20,276 - INFO - Connecting to server: 3.24.82.255
+2026-12-11 11:15:20,709 - INFO - Connected (version 2.0, client OpenSSH_8.9p1)
+2026-12-11 11:15:21,807 - INFO - Authentication (publickey) successful!
+2026-12-11 11:15:26,297 - INFO - 3.24.82.255 | CPU: 3% | Memory: 53% | Disk: 40% | Status: HEALTHY
+2026-12-11 11:15:26,341 - INFO - Infrastructure health monitoring completed
