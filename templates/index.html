@@ -4,12 +4,10 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
     <title>Infrastructure Monitoring | AIOps</title>
 
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
     <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
-
     <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.7/dist/chart.umd.min.js"></script>
 
     <style>
@@ -36,10 +34,7 @@
             font-family: 'Inter', sans-serif;
         }
 
-        .container {
-            max-width: 1600px;
-            margin: auto;
-        }
+        .container { max-width: 1600px; margin: auto; }
 
         .header {
             display: flex;
@@ -110,10 +105,7 @@
             align-items: center;
         }
 
-        .stat-label {
-            font-size: 13px;
-            color: var(--muted);
-        }
+        .stat-label { font-size: 13px; color: var(--muted); }
 
         .stat-icon {
             width: 38px;
@@ -159,10 +151,7 @@
             margin-bottom: 22px;
         }
 
-        .section-title {
-            font-size: 17px;
-            font-weight: 700;
-        }
+        .section-title { font-size: 17px; font-weight: 700; }
 
         .section-subtitle {
             color: var(--muted);
@@ -170,11 +159,7 @@
             margin-top: 6px;
         }
 
-        .filters {
-            display: flex;
-            gap: 10px;
-            flex-wrap: wrap;
-        }
+        .filters { display: flex; gap: 10px; flex-wrap: wrap; }
 
         .search {
             background: var(--bg);
@@ -205,6 +190,7 @@
         }
 
         button:hover { background: #2563eb; }
+        button:disabled { opacity: .6; cursor: not-allowed; }
 
         .table-container { overflow-x: auto; }
 
@@ -232,10 +218,7 @@
 
         tbody tr:hover { background: #172438; }
 
-        .server-name {
-            font-weight: 600;
-            color: #e2e8f0;
-        }
+        .server-name { font-weight: 600; color: #e2e8f0; }
 
         .progress-wrapper {
             display: flex;
@@ -252,17 +235,8 @@
             overflow: hidden;
         }
 
-        .progress-bar {
-            height: 100%;
-            border-radius: 20px;
-        }
-
-        .progress-value {
-            font-size: 11px;
-            color: #cbd5e1;
-            min-width: 35px;
-        }
-
+        .progress-bar { height: 100%; border-radius: 20px; }
+        .progress-value { font-size: 11px; color: #cbd5e1; min-width: 35px; }
         .bar-green { background: var(--green); }
         .bar-orange { background: var(--orange); }
         .bar-red { background: var(--red); }
@@ -277,20 +251,9 @@
             font-weight: 700;
         }
 
-        .healthy {
-            color: #4ade80;
-            background: #123522;
-        }
-
-        .warning {
-            color: #fbbf24;
-            background: #45351a;
-        }
-
-        .critical, .failed {
-            color: #f87171;
-            background: #451d27;
-        }
+        .healthy { color: #4ade80; background: #123522; }
+        .warning { color: #fbbf24; background: #45351a; }
+        .critical, .failed { color: #f87171; background: #451d27; }
 
         .status-dot {
             width: 6px;
@@ -320,9 +283,7 @@
             padding: 9px 12px;
         }
 
-        .download-button:hover {
-            background: #166044;
-        }
+        .download-button:hover { background: #166044; }
 
         .export-button {
             background: #1d4ed8;
@@ -386,10 +347,7 @@
             border-radius: 10px;
         }
 
-        .diag-card h3 {
-            font-size: 14px;
-            margin-top: 0;
-        }
+        .diag-card h3 { font-size: 14px; margin-top: 0; }
 
         pre {
             color: #4ade80;
@@ -409,10 +367,7 @@
             margin: 20px auto;
         }
 
-        .export-form {
-            display: grid;
-            gap: 18px;
-        }
+        .export-form { display: grid; gap: 18px; }
 
         .export-field label {
             display: block;
@@ -421,11 +376,7 @@
             margin-bottom: 9px;
         }
 
-        .export-field select {
-            width: 100%;
-            padding: 12px;
-            font-size: 13px;
-        }
+        .export-field select { width: 100%; padding: 12px; font-size: 13px; }
 
         .export-description {
             background: var(--bg);
@@ -444,12 +395,160 @@
             margin-top: 5px;
         }
 
-        @keyframes spin {
-            to { transform: rotate(360deg); }
+        /* LINUX SERVICE MANAGEMENT */
+
+        .service-layout {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
         }
+
+        .service-controls,
+        .service-results {
+            background: var(--bg);
+            border: 1px solid var(--border);
+            border-radius: 10px;
+            padding: 20px;
+        }
+
+        .service-controls label {
+            display: block;
+            color: var(--muted);
+            font-size: 12px;
+            margin-bottom: 9px;
+        }
+
+        .service-controls select {
+            width: 100%;
+            padding: 12px;
+            margin-bottom: 20px;
+        }
+
+        .service-options {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 12px;
+            margin-bottom: 20px;
+        }
+
+        .service-option {
+            display: flex !important;
+            align-items: center;
+            gap: 10px;
+            padding: 13px;
+            border: 1px solid var(--border);
+            border-radius: 8px;
+            background: var(--surface);
+            font-size: 12px !important;
+            cursor: pointer;
+            margin: 0 !important;
+        }
+
+        .service-option input {
+            accent-color: var(--blue);
+            width: 16px;
+            height: 16px;
+        }
+
+        .service-option:hover { border-color: var(--blue); }
+
+        .service-check-button {
+            width: 100%;
+            padding: 13px;
+        }
+
+        .service-results { min-height: 250px; }
+
+        .service-result {
+            padding: 15px 0;
+            border-bottom: 1px solid var(--border);
+        }
+
+        .service-result:last-child { border-bottom: none; }
+
+        .service-result-top {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .service-result-name { font-size: 13px; font-weight: 600; }
+
+        .service-result-detail {
+            font-size: 11px;
+            color: var(--muted);
+            margin-top: 5px;
+        }
+
+        .service-badge {
+            padding: 7px 10px;
+            border-radius: 20px;
+            font-size: 10px;
+            font-weight: 700;
+            white-space: nowrap;
+        }
+
+        .service-running { color: #4ade80; background: #123522; }
+        .service-stopped { color: #fbbf24; background: #45351a; }
+        .service-missing,
+        .service-failed { color: #f87171; background: #451d27; }
+        .service-unknown { color: #93c5fd; background: #203b62; }
+
+        .service-message {
+            color: var(--muted);
+            font-size: 12px;
+            line-height: 1.7;
+        }
+
+        .service-actions {
+            display: flex;
+            gap: 7px;
+            flex-wrap: wrap;
+            margin-top: 12px;
+        }
+
+        .service-action-btn {
+            font-size: 10px;
+            padding: 8px 10px;
+        }
+
+        .btn-install { background: #174b3a; color: #4ade80; }
+        .btn-start { background: #174b3a; color: #4ade80; }
+        .btn-stop { background: #54232b; color: #fca5a5; }
+        .btn-restart { background: #45351a; color: #fbbf24; }
+        .btn-history { background: #263449; color: #cbd5e1; }
+
+        .service-history-item {
+            padding: 13px;
+            border: 1px solid var(--border);
+            border-radius: 8px;
+            margin-bottom: 10px;
+            background: var(--surface);
+        }
+
+        .service-history-item strong {
+            font-size: 12px;
+        }
+
+        .service-history-item p {
+            font-size: 11px;
+            color: var(--muted);
+            margin: 7px 0 0;
+            line-height: 1.6;
+        }
+
+        .history-success { color: #4ade80; }
+        .history-failed { color: #f87171; }
+
+        @keyframes spin { to { transform: rotate(360deg); } }
 
         @media(max-width: 1100px) {
             .stats { grid-template-columns: repeat(3, 1fr); }
+        }
+
+        @media(max-width: 800px) {
+            .service-layout { grid-template-columns: 1fr; }
         }
 
         @media(max-width: 700px) {
@@ -475,12 +574,18 @@
             .footer { flex-direction: column; }
             .header-right { width: 100%; }
         }
+
+        @media(max-width: 450px) {
+            .service-options { grid-template-columns: 1fr; }
+        }
     </style>
 </head>
 
 <body>
 
 <div class="container">
+
+    <!-- HEADER -->
 
     <header class="header">
         <div>
@@ -505,6 +610,8 @@
             </div>
         </div>
     </header>
+
+    <!-- SUMMARY CARDS -->
 
     <div class="stats">
 
@@ -554,6 +661,8 @@
         </div>
 
     </div>
+
+    <!-- SERVER INFRASTRUCTURE -->
 
     <section class="section">
 
@@ -691,6 +800,184 @@
 
     </section>
 
+    <!-- LINUX SERVICE MANAGEMENT -->
+
+    <section class="section" id="serviceManagement">
+
+        <div class="section-header">
+            <div>
+                <div class="section-title">
+                    <i class="fa-solid fa-gears blue"></i>
+                    Linux Service Management & Automation
+                </div>
+
+                <div class="section-subtitle">
+                    Check, install, start, stop and restart Linux services.
+                </div>
+            </div>
+
+            <span class="status healthy">
+                <span class="status-dot"></span>
+                SERVICE MANAGEMENT
+            </span>
+        </div>
+
+        <div class="service-layout">
+
+            <div class="service-controls">
+
+                <h3 style="font-size:14px; margin-top:0;">
+                    <i class="fa-solid fa-server blue"></i>
+                    Server & Service Selection
+                </h3>
+
+                <label for="serviceServer">Select Linux Server</label>
+
+                <select id="serviceServer">
+                    <option value="">Select a registered server</option>
+                </select>
+
+                <label>Select Services</label>
+
+                <div class="service-options">
+
+                    <label class="service-option">
+                        <input type="checkbox" value="nginx">
+                        Nginx
+                    </label>
+
+                    <label class="service-option">
+                        <input type="checkbox" value="docker">
+                        Docker
+                    </label>
+
+                    <label class="service-option">
+                        <input type="checkbox" value="apache">
+                        Apache
+                    </label>
+
+                    <label class="service-option">
+                        <input type="checkbox" value="mysql">
+                        MySQL
+                    </label>
+
+                    <label class="service-option">
+                        <input type="checkbox" value="postgresql">
+                        PostgreSQL
+                    </label>
+
+                    <label class="service-option">
+                        <input type="checkbox" value="ssh">
+                        SSH
+                    </label>
+
+                    <label class="service-option">
+                        <input type="checkbox" value="cron">
+                        Cron
+                    </label>
+
+                </div>
+
+                <div style="display:flex; gap:10px; margin-bottom:15px;">
+
+                    <button
+                        type="button"
+                        class="history-button"
+                        onclick="selectAllServices()"
+                    >
+                        Select All
+                    </button>
+
+                    <button
+                        type="button"
+                        class="history-button"
+                        onclick="clearServiceSelection()"
+                    >
+                        Clear
+                    </button>
+
+                </div>
+
+                <button
+                    type="button"
+                    class="service-check-button"
+                    id="checkServicesButton"
+                    onclick="checkSelectedServices()"
+                >
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                    Check Selected Services
+                </button>
+
+                <button
+                    type="button"
+                    class="history-button"
+                    style="width:100%; margin-top:12px;"
+                    onclick="loadServiceHistory()"
+                >
+                    <i class="fa-solid fa-clock-rotate-left"></i>
+                    View Service History
+                </button>
+
+                <p class="service-message" style="margin-bottom:0;">
+                    Service checks are read-only. Install and service control
+                    operations require confirmation.
+                </p>
+
+            </div>
+
+            <div class="service-results">
+
+                <h3 style="font-size:14px; margin-top:0;">
+                    <i class="fa-solid fa-clipboard-check green-text"></i>
+                    Service Check Results
+                </h3>
+
+                <p class="service-message" id="serviceResultMessage">
+                    Select a server and one or more services.
+                    Click Check Selected Services to retrieve their status.
+                </p>
+
+                <div id="serviceResultsList"></div>
+
+            </div>
+
+        </div>
+
+        <!-- SERVICE HISTORY -->
+
+        <div
+            id="serviceHistoryPanel"
+            style="display:none; margin-top:22px;"
+        >
+
+            <div class="section-header">
+                <div>
+                    <div class="section-title">
+                        <i class="fa-solid fa-clock-rotate-left blue"></i>
+                        Service Operation History
+                    </div>
+
+                    <div class="section-subtitle">
+                        Previous installation and service management operations.
+                    </div>
+                </div>
+
+                <button
+                    class="history-button"
+                    onclick="closeServiceHistory()"
+                >
+                    Close
+                </button>
+            </div>
+
+            <div id="serviceHistoryResults"></div>
+
+        </div>
+
+    </section>
+
+    <!-- HISTORICAL MONITORING -->
+
     <section class="section" id="historySection" style="display:none">
 
         <div class="section-header">
@@ -718,8 +1005,7 @@
 
 </div>
 
-
-<!-- Export Report Modal -->
+<!-- EXPORT REPORT MODAL -->
 
 <div class="modal" id="exportModal">
     <div class="modal-content" style="max-width:520px">
@@ -773,8 +1059,7 @@
     </div>
 </div>
 
-
-<!-- Investigation Modal -->
+<!-- INVESTIGATION MODAL -->
 
 <div class="modal" id="investigationModal">
     <div class="modal-content">
@@ -795,15 +1080,16 @@
     </div>
 </div>
 
-
 <script>
 
     let historyChartInstance = null;
 
-    // Export configuration
     let exportType = "all";
     let selectedServer = null;
 
+    // =========================================
+    // SERVER SEARCH AND FILTER
+    // =========================================
 
     function filterServers() {
 
@@ -831,8 +1117,10 @@
             });
     }
 
+    // =========================================
+    // EXPORT REPORT
+    // =========================================
 
-    // Open export modal for a server or complete dashboard.
     function openExportModal(type, server = null) {
 
         exportType = type;
@@ -858,19 +1146,15 @@
 
             description.textContent =
                 "Download a combined report containing monitoring information for all registered servers.";
-
         }
 
         modal.style.display = "block";
     }
 
-
     function closeExportModal() {
         document.getElementById("exportModal").style.display = "none";
     }
 
-
-    // Send the selected export configuration to Flask.
     function downloadReport(event) {
 
         event.preventDefault();
@@ -902,10 +1186,12 @@
 
         closeExportModal();
 
-        // Browser handles the file download response from Flask.
         window.location.href = downloadUrl;
     }
 
+    // =========================================
+    // SERVER INVESTIGATION
+    // =========================================
 
     async function investigateServer(server) {
 
@@ -987,6 +1273,9 @@
         }
     }
 
+    // =========================================
+    // HISTORICAL MONITORING
+    // =========================================
 
     async function showHistory(server) {
 
@@ -1004,11 +1293,7 @@
         section.scrollIntoView({ behavior: "smooth" });
 
         if (historyChartInstance) {
-
-            if (typeof historyChartInstance.destroy === "function") {
-                historyChartInstance.destroy();
-            }
-
+            historyChartInstance.destroy();
             historyChartInstance = null;
         }
 
@@ -1171,21 +1456,690 @@
         }
     }
 
-
     function closeHistory() {
         document.getElementById("historySection").style.display = "none";
     }
 
+    // =========================================
+    // LINUX SERVICE MANAGEMENT
+    // =========================================
+
+    function loadServiceServers() {
+
+        const dropdown = document.getElementById("serviceServer");
+
+        const rows = document.querySelectorAll(
+            "#serverTable tbody tr"
+        );
+
+        const servers = [];
+
+        rows.forEach(row => {
+
+            const server = row.dataset.server;
+
+            if (server && !servers.includes(server)) {
+                servers.push(server);
+            }
+        });
+
+        servers.forEach(server => {
+
+            const option = document.createElement("option");
+
+            option.value = server;
+            option.textContent = server;
+
+            dropdown.appendChild(option);
+        });
+    }
+
+    function selectAllServices() {
+
+        document.querySelectorAll(
+            "#serviceManagement input[type='checkbox']"
+        ).forEach(checkbox => {
+
+            checkbox.checked = true;
+        });
+    }
+
+    function clearServiceSelection() {
+
+        document.querySelectorAll(
+            "#serviceManagement input[type='checkbox']"
+        ).forEach(checkbox => {
+
+            checkbox.checked = false;
+        });
+    }
+
+    function normalizeServiceResults(results) {
+
+        if (Array.isArray(results)) {
+            return results;
+        }
+
+        if (results && typeof results === "object") {
+
+            return Object.entries(results).map(([key, value]) => {
+
+                if (typeof value === "string") {
+                    return {
+                        name: key,
+                        status: value
+                    };
+                }
+
+                return {
+                    name: value.name || value.service || key,
+                    ...value
+                };
+            });
+        }
+
+        return [];
+    }
+
+    function createServiceActionButton(
+        label,
+        action,
+        service,
+        className,
+        icon
+    ) {
+
+        const button = document.createElement("button");
+
+        button.type = "button";
+        button.className =
+            `service-action-btn ${className}`;
+
+        button.innerHTML =
+            `<i class="fa-solid ${icon}"></i> ${label}`;
+
+        button.addEventListener("click", () => {
+
+            performServiceAction(
+                service,
+                action
+            );
+        });
+
+        return button;
+    }
+
+    function renderServiceResults(results, server) {
+
+        const container = document.getElementById(
+            "serviceResultsList"
+        );
+
+        container.replaceChildren();
+
+        results.forEach(service => {
+
+            const serviceId =
+                service.service ||
+                service.id ||
+                service.name;
+
+            const status = String(
+                service.status || "unknown"
+            ).toLowerCase().replaceAll(" ", "_");
+
+            const result = document.createElement("div");
+            result.className = "service-result";
+
+            const top = document.createElement("div");
+            top.className = "service-result-top";
+
+            const details = document.createElement("div");
+
+            const name = document.createElement("div");
+            name.className = "service-result-name";
+            name.textContent = service.name || serviceId;
+
+            const description = document.createElement("div");
+            description.className = "service-result-detail";
+            description.textContent =
+                service.message || "Status retrieved from server.";
+
+            details.append(name, description);
+
+            const badge = document.createElement("span");
+            badge.className = "service-badge";
+
+            if (status === "running") {
+
+                badge.textContent = "RUNNING";
+                badge.classList.add("service-running");
+
+            } else if (status === "stopped") {
+
+                badge.textContent = "STOPPED";
+                badge.classList.add("service-stopped");
+
+            } else if (
+                status === "not_installed" ||
+                status === "not installed"
+            ) {
+
+                badge.textContent = "NOT INSTALLED";
+                badge.classList.add("service-missing");
+
+            } else if (status === "failed") {
+
+                badge.textContent = "FAILED";
+                badge.classList.add("service-failed");
+
+            } else if (status === "masked") {
+
+                badge.textContent = "MASKED";
+                badge.classList.add("service-stopped");
+
+            } else {
+
+                badge.textContent = status.toUpperCase();
+                badge.classList.add("service-unknown");
+            }
+
+            top.append(details, badge);
+            result.appendChild(top);
+
+            const actions = document.createElement("div");
+            actions.className = "service-actions";
+
+            // Install only when not installed.
+
+            if (
+                status === "not_installed" ||
+                status === "not installed"
+            ) {
+
+                actions.appendChild(
+                    createServiceActionButton(
+                        "Install",
+                        "install",
+                        serviceId,
+                        "btn-install",
+                        "fa-download"
+                    )
+                );
+            }
+
+            // Start when installed but stopped or failed.
+
+            if (
+                status === "stopped" ||
+                status === "failed"
+            ) {
+
+                actions.appendChild(
+                    createServiceActionButton(
+                        "Start",
+                        "start",
+                        serviceId,
+                        "btn-start",
+                        "fa-play"
+                    )
+                );
+            }
+
+            // Stop or restart when running.
+
+            if (status === "running") {
+
+                actions.appendChild(
+                    createServiceActionButton(
+                        "Stop",
+                        "stop",
+                        serviceId,
+                        "btn-stop",
+                        "fa-stop"
+                    )
+                );
+
+                actions.appendChild(
+                    createServiceActionButton(
+                        "Restart",
+                        "restart",
+                        serviceId,
+                        "btn-restart",
+                        "fa-rotate"
+                    )
+                );
+            }
+
+            // History for individual service.
+
+            actions.appendChild(
+                createServiceActionButton(
+                    "History",
+                    "history",
+                    serviceId,
+                    "btn-history",
+                    "fa-clock-rotate-left"
+                )
+            );
+
+            result.appendChild(actions);
+            container.appendChild(result);
+        });
+    }
+
+    async function checkSelectedServices() {
+
+        const server = document.getElementById(
+            "serviceServer"
+        ).value;
+
+        const selectedServices = Array.from(
+            document.querySelectorAll(
+                "#serviceManagement input[type='checkbox']:checked"
+            )
+        ).map(checkbox => checkbox.value);
+
+        const message = document.getElementById(
+            "serviceResultMessage"
+        );
+
+        const resultsContainer = document.getElementById(
+            "serviceResultsList"
+        );
+
+        const button = document.getElementById(
+            "checkServicesButton"
+        );
+
+        if (!server) {
+            alert("Please select a Linux server.");
+            return;
+        }
+
+        if (selectedServices.length === 0) {
+            alert("Please select at least one service.");
+            return;
+        }
+
+        button.disabled = true;
+
+        button.innerHTML =
+            '<i class="fa-solid fa-spinner fa-spin"></i> Checking Services...';
+
+        message.textContent =
+            "Connecting to the selected server and checking services...";
+
+        resultsContainer.replaceChildren();
+
+        try {
+
+            const response = await fetch("/api/services/check", {
+
+                method: "POST",
+
+                headers: {
+                    "Content-Type": "application/json"
+                },
+
+                body: JSON.stringify({
+                    server: server,
+                    services: selectedServices
+                })
+            });
+
+            const data = await response.json();
+
+            if (!response.ok) {
+                throw new Error(
+                    data.error || "Unable to check services."
+                );
+            }
+
+            const results = normalizeServiceResults(data.results);
+
+            message.textContent =
+                `Results for ${server} — ${results.length} services checked.`;
+
+            renderServiceResults(results, server);
+
+        }
+
+        catch(error) {
+
+            message.textContent =
+                "Service check failed: " + error.message;
+
+            console.error("Service check error:", error);
+        }
+
+        finally {
+
+            button.disabled = false;
+
+            button.innerHTML =
+                '<i class="fa-solid fa-magnifying-glass"></i> Check Selected Services';
+        }
+    }
+
+    // =========================================
+    // INSTALL / START / STOP / RESTART
+    // =========================================
+
+    async function performServiceAction(service, action) {
+
+        const server = document.getElementById(
+            "serviceServer"
+        ).value;
+
+        if (!server) {
+            alert("Please select a server.");
+            return;
+        }
+
+        const actionLabels = {
+            install: "INSTALL",
+            start: "START",
+            stop: "STOP",
+            restart: "RESTART"
+        };
+
+        const label = actionLabels[action];
+
+        if (!label) {
+            alert("Unsupported service operation.");
+            return;
+        }
+
+        const confirmation = confirm(
+            `Are you sure you want to ${label} ${service} on ${server}?\n\n` +
+            "This operation will make a change to the remote Linux server."
+        );
+
+        if (!confirmation) {
+            return;
+        }
+
+        const message = document.getElementById(
+            "serviceResultMessage"
+        );
+
+        const container = document.getElementById(
+            "serviceResultsList"
+        );
+
+        message.textContent =
+            `${label} operation is running for ${service} on ${server}...`;
+
+        container.querySelectorAll("button").forEach(button => {
+            button.disabled = true;
+        });
+
+        try {
+
+            const endpoint = action === "install"
+                ? "/api/services/install"
+                : "/api/services/action";
+
+            const response = await fetch(endpoint, {
+
+                method: "POST",
+
+                headers: {
+                    "Content-Type": "application/json"
+                },
+
+                body: JSON.stringify({
+                    server: server,
+                    service: service,
+                    action: action,
+                    confirmed: true
+                })
+            });
+
+            const data = await response.json();
+
+            if (!response.ok || data.success !== true) {
+
+                throw new Error(
+                    data.error ||
+                    data.message ||
+                    "Service operation failed."
+                );
+            }
+
+            message.textContent =
+                `${label} completed: ${service} on ${server}. ` +
+                (data.message || "");
+
+            // Refresh the status after the operation.
+
+            await checkSingleService(service, server);
+
+        }
+
+        catch(error) {
+
+            message.textContent =
+                `${label} failed for ${service}: ${error.message}`;
+
+            console.error("Service operation error:", error);
+        }
+
+        finally {
+
+            container.querySelectorAll("button").forEach(button => {
+                button.disabled = false;
+            });
+        }
+    }
+
+    async function checkSingleService(service, server) {
+
+        const message = document.getElementById(
+            "serviceResultMessage"
+        );
+
+        try {
+
+            const response = await fetch("/api/services/check", {
+
+                method: "POST",
+
+                headers: {
+                    "Content-Type": "application/json"
+                },
+
+                body: JSON.stringify({
+                    server: server,
+                    services: [service]
+                })
+            });
+
+            const data = await response.json();
+
+            if (!response.ok) {
+                throw new Error(
+                    data.error || "Unable to refresh service status."
+                );
+            }
+
+            const results = normalizeServiceResults(data.results);
+
+            renderServiceResults(results, server);
+
+        }
+
+        catch(error) {
+
+            message.textContent =
+                "Operation completed, but status refresh failed: " +
+                error.message;
+        }
+    }
+
+    // =========================================
+    // SERVICE HISTORY
+    // =========================================
+
+    async function loadServiceHistory(service = null) {
+
+        const server = document.getElementById(
+            "serviceServer"
+        ).value;
+
+        const panel = document.getElementById(
+            "serviceHistoryPanel"
+        );
+
+        const results = document.getElementById(
+            "serviceHistoryResults"
+        );
+
+        if (!server) {
+            alert("Please select a server first.");
+            return;
+        }
+
+        panel.style.display = "block";
+
+        panel.scrollIntoView({
+            behavior: "smooth"
+        });
+
+        results.replaceChildren();
+
+        const loading = document.createElement("p");
+        loading.className = "service-message";
+        loading.textContent = "Loading service operation history...";
+
+        results.appendChild(loading);
+
+        try {
+
+            const response = await fetch(
+                `/api/services/history?server=${encodeURIComponent(server)}`
+            );
+
+            const data = await response.json();
+
+            if (!response.ok || data.success !== true) {
+
+                throw new Error(
+                    data.error || "Unable to retrieve service history."
+                );
+            }
+
+            results.replaceChildren();
+
+            let history = Array.isArray(data.history)
+                ? data.history
+                : [];
+
+            if (service) {
+
+                history = history.filter(item =>
+                    String(item.service_name || "").toLowerCase() ===
+                    service.toLowerCase()
+                );
+            }
+
+            if (history.length === 0) {
+
+                const empty = document.createElement("p");
+                empty.className = "service-message";
+                empty.textContent =
+                    "No service operation history found for this selection.";
+
+                results.appendChild(empty);
+                return;
+            }
+
+            history.forEach(item => {
+
+                const card = document.createElement("div");
+                card.className = "service-history-item";
+
+                const heading = document.createElement("strong");
+
+                heading.textContent =
+                    `${item.service_name || "Service"} — ` +
+                    `${String(item.action || "").toUpperCase()}`;
+
+                const success = (
+                    item.success === true ||
+                    item.success === 1 ||
+                    item.success === "1"
+                );
+
+                const status = document.createElement("span");
+
+                status.className = success
+                    ? "history-success"
+                    : "history-failed";
+
+                status.textContent = success
+                    ? "  SUCCESS"
+                    : "  FAILED";
+
+                const details = document.createElement("p");
+
+                details.textContent =
+                    `Server: ${item.server_ip || server}\n` +
+                    `Previous status: ${item.previous_status || "Unknown"}\n` +
+                    `Final status: ${item.final_status || "Unknown"}\n` +
+                    `Message: ${item.message || "No additional details"}\n` +
+                    `Date: ${item.created_at || "Unknown"}`;
+
+                card.append(heading, status, details);
+
+                results.appendChild(card);
+            });
+
+        }
+
+        catch(error) {
+
+            results.replaceChildren();
+
+            const errorMessage = document.createElement("p");
+            errorMessage.className = "service-message red-text";
+            errorMessage.textContent = error.message;
+
+            results.appendChild(errorMessage);
+        }
+    }
+
+    function closeServiceHistory() {
+
+        document.getElementById(
+            "serviceHistoryPanel"
+        ).style.display = "none";
+    }
+
+    // =========================================
+    // GENERAL DASHBOARD FUNCTIONS
+    // =========================================
 
     function closeModal() {
         document.getElementById("investigationModal").style.display = "none";
     }
 
-
     function refreshDashboard() {
         window.location.reload();
     }
 
+    // =========================================
+    // PAGE INITIALIZATION
+    // =========================================
+
+    document.addEventListener("DOMContentLoaded", function() {
+        loadServiceServers();
+    });
+
+    // =========================================
+    // AUTOMATIC REFRESH
+    // =========================================
 
     let remaining = 60;
 
@@ -1205,9 +2159,18 @@
         const historyOpen =
             document.getElementById("historySection").style.display === "block";
 
+        const serviceHistoryOpen =
+            document.getElementById("serviceHistoryPanel").style.display === "block";
+
         if (remaining <= 0) {
 
-            if (!modalOpen && !exportOpen && !historyOpen && !document.hidden) {
+            if (
+                !modalOpen &&
+                !exportOpen &&
+                !historyOpen &&
+                !serviceHistoryOpen &&
+                !document.hidden
+            ) {
                 window.location.reload();
             }
 
@@ -1216,6 +2179,9 @@
 
     }, 1000);
 
+    // =========================================
+    // CLOSE MODALS ON BACKGROUND CLICK
+    // =========================================
 
     window.addEventListener("click", event => {
 
@@ -1232,10 +2198,10 @@
         if (event.target === exportModal) {
             closeExportModal();
         }
-
     });
 
 </script>
 
 </body>
 </html>
+
